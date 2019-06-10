@@ -8,6 +8,7 @@
 ** Include Images of bot
 
 ## Wednesday, June 12th
+* MVC Presentation
 * Bots sending stored data
 * Data routed MySQL and Dashboard
 * Graphs plotted D3
