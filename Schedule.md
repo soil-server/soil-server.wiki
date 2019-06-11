@@ -1,8 +1,8 @@
 # Welcome to the soil-server schedule wiki!
 
 ## Monday, June 10th
-* Bots working
-* Dashboard (all present no style)
+* ✓ Bots working
+* ✓ Dashboard (all present no style)
 * ✓ Dataset found and converted to display
 * ✓ Have MVP ready
 ** Include Images of bot
